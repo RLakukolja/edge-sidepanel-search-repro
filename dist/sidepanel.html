@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Bug POC</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #status {
+      margin-top: 16px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h3>Search Side Panel Bug POC</h3>
+  <p>Click the button to trigger <code>chrome.search.query</code> from the side panel context.</p>
+  <button id="searchBtn">Trigger Search</button>
+  <div id="status"></div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Bug POC — Options</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 40px;
+      max-width: 480px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    #status {
+      margin-top: 16px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h2>Search Bug POC — Extension Page</h2>
+  <p>Tests <code>chrome.search.query</code> from an extension options page context.</p>
+  <button id="searchBtn">Trigger Search</button>
+  <div id="status"></div>
+  <script src="options.js"></script>
+</body>
+</html>

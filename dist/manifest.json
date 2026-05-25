@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Search Side Panel Bug POC",
+  "version": "1.0",
+  "description": "POC: chrome.search.query from side panel crashes Edge",
+  "permissions": [
+    "sidePanel",
+    "search"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Search Bug POC",
+    "default_popup": "popup.html"
+  }
+}
